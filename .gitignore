@@ -1,0 +1,54 @@
+
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# Build outputs and caches
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Signing credentials
+*.jks
+*.keystore
+*.p12
+*.pem
+
+# Debug and temporary files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Local databases and user data
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+
+# Local machine configuration
+.claude/
+install.ps1
+
+# Temporary Gradle logs
+gradle-error.txt
+gradle-lock-error.txt
+reanimated-cmake-error.txt
+
+# Personal VS Code settings
+.vscode/settings.json

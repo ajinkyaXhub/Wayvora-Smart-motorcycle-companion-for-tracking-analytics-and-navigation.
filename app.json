@@ -1,0 +1,77 @@
+
+{
+  "expo": {
+    "name": "Wayvora",
+    "slug": "wayvora",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/wayvora-icon.png",
+    "scheme": "wayvora",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+
+  "android": {
+    "package": "com.wayvora.app",
+    "permissions": [
+      "ACCESS_COARSE_LOCATION",
+      "ACCESS_FINE_LOCATION",
+      "FOREGROUND_SERVICE",
+      "FOREGROUND_SERVICE_LOCATION",
+      "ACCESS_BACKGROUND_LOCATION",
+      "POST_NOTIFICATIONS",
+      "android.permission.ACCESS_COARSE_LOCATION",
+      "android.permission.ACCESS_FINE_LOCATION",
+      "android.permission.ACCESS_BACKGROUND_LOCATION",
+      "android.permission.RECEIVE_BOOT_COMPLETED",
+      "android.permission.FOREGROUND_SERVICE",
+      "android.permission.FOREGROUND_SERVICE_LOCATION",
+      "android.permission.POST_NOTIFICATIONS"
+    ],
+    "adaptiveIcon": {
+      "backgroundColor": "#0A0A0A",
+      "foregroundImage": "./assets/images/wayvora-icon.png"
+    },
+    "predictiveBackGestureEnabled": false
+  },
+  
+    "web": {
+      "bundler": "metro",
+      "output": "server",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#0A0A0A"
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "isAndroidBackgroundLocationEnabled": true,
+          "isAndroidForegroundServiceEnabled": true
+        }
+      ],
+      "expo-audio"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "1bdcbf71-9cd0-40cb-aae5-25fb1bcff352"
+      }
+    }
+  }
+}
